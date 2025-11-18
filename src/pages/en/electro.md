@@ -1,24 +1,34 @@
 ---
 title: Electro
-description: intro about the Electro element
+description: Detailed explanation of the Electro element in Genshin Impact.
 layout: ../../layouts/MainLayout.astro
 ---
-Electro is the element of Electricity.
 
-## General Info
-Electro is generally used as a DPS/Sub-DPS element. Electro characters usually have some form of Energy Regeneration.
+# Electro
 
-[Electro-Charged](https://baanish.github.io/reaction-impact/en/electro-charged) is a very useful reaction for dealing damage to groups of enemies. [Superconduct](https://baanish.github.io/reaction-impact/en/superconduct) massively boosts physical damage. [Overloaded](https://baanish.github.io/reaction-impact/en/overloaded) is used very rarely as its damage is lackluster.
+## 5-Second Summary
+**Electro** (Lightning) focuses on **Energy Recharge** and fast, multi-hit reactions. It is the key enabler for **Dendro** reactions (Aggravate/Hyperbloom) and **Physical** teams.
 
-The reactions with [Dendro](https://baanish.github.io/reaction-impact/en/dendro) are incredibly powerful, and scale very well but I dont know much about them.
-## Reactions
+## 1-Minute Explanation
+Electro used to be weak, but Dendro saved it.
+*   **Energy:** Electro Resonance generates extra energy particles, helping the team use Bursts more often.
+*   **Dendro Synergy:** Electro is required for **Quicken/Aggravate** (Damage Boost) and **Hyperbloom** (Homing Missiles).
+*   **Physical Synergy:** Required for **Superconduct** (-40% Phys RES).
+*   **Playstyle:** Often involves fast attacks and off-field damage (Fischl, Yae Miko, Beidou).
 
-[Crystalize](https://baanish.github.io/reaction-impact/en/crystalize)
+## Max Detail
+### Mechanics
+*   **Reactions:**
+    *   **Aggravate:** Adds flat damage to Electro hits (scales with EM).
+    *   **Hyperbloom:** Triggers Dendro Cores to fly at enemies.
+    *   **Electro-Charged:** DoT and stun.
+    *   **Overload:** Knockback and Pyro DMG.
+*   **Resonance (High Voltage):**
+    *   Affected by Hydro duration -40%.
+    *   Superconduct, Overloaded, Electro-Charged, Quicken, Aggravate, or Hyperbloom have a 100% chance to generate an Electro Elemental Particle (CD: 5s).
 
-[Electro-Charged](https://baanish.github.io/reaction-impact/en/electrocharged)
-
-[Overload](https://baanish.github.io/reaction-impact/en/overload)
-
-[Superconduct](https://baanish.github.io/reaction-impact/en/superconduct)
-
-[Swirl](https://baanish.github.io/reaction-impact/en/swirl)
+### Key Characters
+*   **Raiden Shogun:** Universal battery and burst DPS.
+*   **Fischl:** The best off-field Electro applier; essential for Aggravate.
+*   **Kuki Shinobu:** Top-tier healer and Hyperbloom trigger.
+*   **Cyno/Keqing/Clorinde:** Aggravate DPS carries.

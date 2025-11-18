@@ -1,28 +1,30 @@
 ---
 title: Swirl
-description: intro about the Swirl reaction
+description: Detailed explanation of the Swirl reaction in Genshin Impact.
 layout: ../../layouts/MainLayout.astro
 ---
 
-## Triggering Elements
-### Anemo
-Applying Anemo onto 
-[Cryo](https://baanish.github.io/reaction-impact/en/cryo), 
-[Electro](https://baanish.github.io/reaction-impact/en/electro), 
-[Hydro](https://baanish.github.io/reaction-impact/en/hydro), 
-and [Pyro](https://baanish.github.io/reaction-impact/en/pyro) 
-can trigger an swirl reaction.
+# Swirl
 
-## Effects
-Applying Anemo onto an enemy with one of the PECH
-([Cryo](https://baanish.github.io/reaction-impact/en/cryo), 
-[Electro](https://baanish.github.io/reaction-impact/en/electro), 
-[Hydro](https://baanish.github.io/reaction-impact/en/hydro), 
-and [Pyro](https://baanish.github.io/reaction-impact/en/pyro)) 
-elements will case an AOE ring of damage of that element around the affected enemy. 
-    
-> **_NOTE:_**  It is possible to swirl an element on the player character as well, Jean and Kazuha are two examples who can do that.
+## 5-Second Summary
+**Swirl** is a transformative reaction triggered by **Anemo** + **Pyro/Hydro/Electro/Cryo**. It deals **AoE Elemental DMG** of the absorbed element and spreads that element to nearby enemies.
 
-This effect will trigger the asscoiated reactions if the enemies around the swirled character have an element on them.
+## 1-Minute Explanation
+Swirl is the bread and butter of Anemo supports.
+*   **Spread:** If you Swirl Pyro on one enemy, it spreads Pyro to everyone nearby.
+*   **Double Swirl:** Advanced technique where you Swirl two elements at once (e.g., Electro-Charged water) to buff/shred resistance for both.
+*   **Viridescent Venerer:** Always use this set. Swirling an element reduces enemy resistance to it by 40%.
+*   **Chain Reaction:** Swirls can trigger *other* reactions. For example, Swirling Pyro onto a group of enemies affected by Electro will trigger massive AoE Overloads.
 
-> **_Example:_**  Swirling [Pyro](https://baanish.github.io/reaction-impact/en/pyro) near an ememy effected by [Cryo](https://baanish.github.io/reaction-impact/en/cryo) will trigger an [Melt](https://baanish.github.io/reaction-impact/en/melt) reaction on the enemy with cryo on it.
+## Max Detail
+### Mechanics
+*   **Transformative Reaction:** Scales with Level and EM. Cannot Crit.
+*   **Formula:** `Level Multiplier * 0.6 * (1 + 16 * EM / (EM + 2000))`
+*   **Absorption Priority:** When Anemo skills come into contact with multiple elements, they "absorb" one to deal extra damage.
+    *   *Standard Priority:* Pyro > Hydro > Electro > Cryo.
+    *   *Anemo Traveler:* Cryo > Pyro > Hydro > Electro.
+*   **Quadratic Scaling:** In a group of enemies, each Swirl hits everyone. If you group 5 enemies and Swirl, you deal 5 instances of damage to *each* enemy (25 hits total). This is why Venti is broken in AoE.
+
+### Strategy
+*   **VV Shred:** The most important part of Swirl. Apply element -> Switch to Anemo -> Use Skill/Burst -> Switch to DPS.
+*   **Driver:** Anemo characters like Sucrose or Heizou can stay on-field to constantly Swirl off-field elements (e.g., Xingqiu rain swords + Beidou lightning).

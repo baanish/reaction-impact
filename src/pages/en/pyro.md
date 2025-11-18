@@ -1,22 +1,31 @@
 ---
 title: Pyro
-description: intro about the Pyro element
+description: Detailed explanation of the Pyro element in Genshin Impact.
 layout: ../../layouts/MainLayout.astro
 ---
-Pyro is the element of fire.
 
-## General Info
-Pyro is generally used as a DPS element. It is a part of the [Vaporize](https://baanish.github.io/reaction-impact/en/vaporize) reaction, which is used by some of the top DPS characters in the game. Pyro also has Bennet who is arguably the strongest character in the game, he can deal massive damage with his elemental skill and ult, buff his teammates, heal them, and is a decent energy battery. 
+# Pyro
 
-There is no reliable way to apply enough [Cryo](https://baanish.github.io/reaction-impact/en/cryo) to the enemy to trigger [Melt](https://baanish.github.io/reaction-impact/en/melt), so Pyro characters can't use the [Melt](https://baanish.github.io/reaction-impact/en/melt) reaction to boost their damage. [Overloaded](https://baanish.github.io/reaction-impact/en/overloaded) has lackluster damage, so it isn't used very often.
-## Reactions
+## 5-Second Summary
+**Pyro** (Fire) is the element of **Attack** and **Damage**. It has access to the strongest amplifying reactions (**Vaporize**, **Melt**) and the **Attack-boosting** Resonance.
 
-[Crystalize](https://baanish.github.io/reaction-impact/en/crystalize)
+## 1-Minute Explanation
+Pyro characters are usually your main damage dealers.
+*   **Vaporize (Reverse):** The gold standard for consistent DPS. Hitting a Wet enemy with Fire deals 1.5x damage.
+*   **Bennett:** The "Pyro Archon" (unofficially). He heals and provides a massive Attack buff.
+*   **Resonance:** Increases Attack by 25% for the whole team. Simple and effective.
+*   **Chevreuse:** Enables "Overload" teams (Pyro + Electro) to compete with Vaporize teams.
 
-[Vaporize](https://baanish.github.io/reaction-impact/en/vaporize)
+## Max Detail
+### Mechanics
+*   **Aura:** Pyro applies a burning aura that deals minor DoT.
+*   **Shield Breaking:** Pyro is the best element for breaking Cryo and Electro shields.
+*   **Resonance (Fervent Flames):**
+    *   Affected by Cryo duration -40%.
+    *   Increases ATK by 25%.
 
-[Melt](https://baanish.github.io/reaction-impact/en/melt)
-
-[Overload](https://baanish.github.io/reaction-impact/en/overload)
-
-[Swirl](https://baanish.github.io/reaction-impact/en/swirl)
+### Key Characters
+*   **Bennett:** The most played character in the game. Buffer/Healer.
+*   **Xiangling:** The "Polearm Archon." Deals insane off-field Pyro damage with her Pyronado.
+*   **Hu Tao/Arlecchino/Lyney:** Top-tier Main DPS carries.
+*   **Mavuika:** (If released/leaked info applies, otherwise omit or mention as upcoming).

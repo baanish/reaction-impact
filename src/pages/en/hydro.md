@@ -1,20 +1,30 @@
 ---
 title: Hydro
-description: intro about the Hydro element
+description: Detailed explanation of the Hydro element in Genshin Impact.
 layout: ../../layouts/MainLayout.astro
 ---
-Hydro is the element of water.
 
-## General Info
-Hydro is generally used as a Support/Sub-DPS element. Hydro characters usually have hp scaling abilities. It is a part of the [Vaporize](https://baanish.github.io/reaction-impact/en/vaporize) reaction, which is used by some of the top DPS characters in the game. [Frozen](https://baanish.github.io/reaction-impact/en/frozen) is a very useful for crowd control but hydro benefits less from it than [Cryo](https://baanish.github.io/reaction-impact/en/cryo). [Electro-charged](https://baanish.github.io/reaction-impact/en/electro-charged) is a very useful reaction for Hydro characters, as it allows them to do more damage to groups of enemies.
-## Reactions
+# Hydro
 
-[Crystalize](https://baanish.github.io/reaction-impact/en/crystalize)
+## 5-Second Summary
+**Hydro** (Water) is the most **versatile** element. It is the enabler for almost every top-meta team (Vaporize, Freeze, Bloom, Taser) and scales heavily with **HP**.
 
-[Frozen](https://baanish.github.io/reaction-impact/en/frozen)
+## 1-Minute Explanation
+"Hydro is the best element." You'll hear this often.
+*   **Enabler:** You need Hydro to Freeze enemies, to Vaporize Pyro hits, and to create Dendro Cores for Bloom.
+*   **HP Scaling:** Most Hydro characters (Yelan, Furina, Neuvillette, Kokomi) scale their damage and healing based on their Max HP.
+*   **Healing:** The element of healing. Almost all dedicated healers are Hydro or interact with it.
+*   **Resonance:** Increases Max HP by 25%. This is a massive buff for Hydro teams.
 
-[Vaporize](https://baanish.github.io/reaction-impact/en/vaporize)
+## Max Detail
+### Mechanics
+*   **Gauge Theory:** Hydro application is often "strong," meaning it persists longer and allows multiple reactions (e.g., one unit of Hydro allows two units of Pyro to Vaporize).
+*   **Resonance (Soothing Water):**
+    *   Affected by Pyro duration -40%.
+    *   Max HP increased by 25%.
 
-[Electro-Charged](https://baanish.github.io/reaction-impact/en/electrocharged)
-
-[Swirl](https://baanish.github.io/reaction-impact/en/swirl)
+### Key Characters
+*   **Xingqiu/Yelan:** The "Hydro Sub-DPS" duo. Essential for applying Hydro from off-field.
+*   **Furina:** Massive team-wide damage buffer and sub-DPS. Drains team HP to buff them.
+*   **Neuvillette:** The "Hydro Dragon." An incredibly self-sufficient main DPS.
+*   **Kokomi:** Top-tier healer and AoE Hydro applier.
