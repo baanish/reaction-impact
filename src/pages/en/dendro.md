@@ -1,9 +1,6 @@
 ---
 title: Dendro
 description: Detailed explanation of the Dendro element in Genshin Impact.
----
-title: Dendro
-description: Detailed explanation of the Dendro element in Genshin Impact.
 layout: ../../layouts/MainLayout.astro
 ---
 
