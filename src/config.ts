@@ -35,10 +35,12 @@ export const KNOWN_LANGUAGES = {
 
 export const SIDEBAR = {
 	en: [
-		{ text: 'Navigation', header: true, open:true },
-		{ text: 'Home',link: 'reaction-impact/en/introduction' },
-		{ text: 'Elements', header: true, open:true },
-		{ text: 'Anemo',link: 'reaction-impact/en/anemo' },
+		{ text: 'Navigation', header: true, open: true },
+		{ text: 'Home', link: 'reaction-impact/en/introduction' },
+		{ text: 'Nod-Krai Region', link: 'reaction-impact/en/nod-krai' },
+
+		{ text: 'Elements', header: true, open: true },
+		{ text: 'Anemo', link: 'reaction-impact/en/anemo' },
 		{ text: 'Cryo', link: 'reaction-impact/en/cryo' },
 		{ text: 'Dendro', link: 'reaction-impact/en/dendro' },
 		{ text: 'Electro', link: 'reaction-impact/en/electro' },
@@ -46,40 +48,18 @@ export const SIDEBAR = {
 		{ text: 'Hydro', link: 'reaction-impact/en/hydro' },
 		{ text: 'Pyro', link: 'reaction-impact/en/pyro' },
 
-		{ text: 'Anemo Reactions', header: true },
-		{ text: 'Swirl', link: 'reaction-impact/en/swirl'},
+		{ text: 'Standard Reactions', header: true, open: true },
+		{ text: 'Crystalize', link: 'reaction-impact/en/crystalize' },
+		{ text: 'Electro-Charged', link: 'reaction-impact/en/electrocharged' },
+		{ text: 'Frozen', link: 'reaction-impact/en/frozen' },
+		{ text: 'Melt', link: 'reaction-impact/en/melt' },
+		{ text: 'Overload', link: 'reaction-impact/en/overload' },
+		{ text: 'Superconduct', link: 'reaction-impact/en/superconduct' },
+		{ text: 'Swirl', link: 'reaction-impact/en/swirl' },
+		{ text: 'Vaporize', link: 'reaction-impact/en/vaporize' },
 
-		{ text: 'Geo Reactions', header: true },
-		{ text: 'Crystalize', link: 'reaction-impact/en/crystalize'},
-
-		{ text: 'Cryo Reactions', header: true },
-		{ text: 'Crystalize', link: 'reaction-impact/en/crystalize'},
-		{ text: 'Frozen', link: 'reaction-impact/en/frozen'},
-		{ text: 'Melt', link: 'reaction-impact/en/melt'},
-		{ text: 'Superconduct', link: 'reaction-impact/en/superconduct'},
-		{ text: 'Swirl', link: 'reaction-impact/en/swirl'},
-
-		{ text: 'Dendro Reactions', header: true },
-
-		{ text: 'Electro Reactions', header: true },
-		{ text: 'Crystalize', link: 'reaction-impact/en/crystalize'},
-		{ text: 'Electro-Charged', link: 'reaction-impact/en/electrocharged'},
-		{ text: 'overload', link: 'reaction-impact/en/overload'},
-		{ text: 'Superconduct', link: 'reaction-impact/en/superconduct'},
-		{ text: 'Swirl', link: 'reaction-impact/en/swirl'},
-
-		{ text: 'Hydro Reactions', header: true },
-		{ text: 'Crystalize', link: 'reaction-impact/en/crystalize'},
-		{ text: 'Frozen', link: 'reaction-impact/en/frozen'},
-		{ text: 'Vaporize', link: 'reaction-impact/en/vaporize'},
-		{ text: 'Electro-Charged', link: 'reaction-impact/en/electrocharged'},
-		{ text: 'Swirl', link: 'reaction-impact/en/swirl'},
-
-		{ text: 'Pyro Reactions', header: true },
-		{ text: 'Crystalize', link: 'reaction-impact/en/crystalize'},
-		{ text: 'Vaporize', link: 'reaction-impact/en/vaporize'},
-		{ text: 'Melt', link: 'reaction-impact/en/melt'},
-		{ text: 'Overload', link: 'reaction-impact/en/overload'},
-		{ text: 'Swirl', link: 'reaction-impact/en/swirl'},
+		{ text: 'Lunar Reactions', header: true, open: true },
+		{ text: 'Lunar Bloom', link: 'reaction-impact/en/lunar-bloom' },
+		{ text: 'Moonshock (Lunar EC)', link: 'reaction-impact/en/lunar-electrocharged' },
 	],
 };
