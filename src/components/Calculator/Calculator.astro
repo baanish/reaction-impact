@@ -1,0 +1,50 @@
+---
+// src/components/Calculator.astro
+---
+
+<div id="calculator">
+  <label for="base-damage">Base Damage:</label>
+  <input type="number" id="base-damage" value="1000" />
+
+  <label for="elemental-mastery">Elemental Mastery:</label>
+  <input type="number" id="elemental-mastery" value="100" />
+
+  <label for="reaction-type">Reaction:</label>
+  <select id="reaction-type">
+    <option value="vaporize-hydro">Vaporize (Hydro on Pyro)</option>
+    <option value="vaporize-pyro">Vaporize (Pyro on Hydro)</option>
+    <option value="melt-pyro">Melt (Pyro on Cryo)</option>
+    <option value="melt-cryo">Melt (Cryo on Pyro)</option>
+  </select>
+
+  <button id="calculate-button">Calculate</button>
+
+  <p>Final Damage: <span id="final-damage"></span></p>
+</div>
+
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    const calculateButton = document.getElementById('calculate-button');
+    calculateButton.addEventListener('click', () => {
+      const baseDamage = parseFloat(document.getElementById('base-damage').value);
+      const elementalMastery = parseFloat(document.getElementById('elemental-mastery').value);
+      const reactionType = document.getElementById('reaction-type').value;
+
+      let multiplier = 1;
+      if (reactionType === 'vaporize-hydro') {
+        multiplier = 2;
+      } else if (reactionType === 'vaporize-pyro') {
+        multiplier = 1.5;
+      } else if (reactionType === 'melt-pyro') {
+        multiplier = 2;
+      } else if (reactionType === 'melt-cryo') {
+        multiplier = 1.5;
+      }
+
+      const emBonus = 2.78 * (elementalMastery / (elementalMastery + 1400));
+      const finalDamage = baseDamage * multiplier * (1 + emBonus);
+
+      document.getElementById('final-damage').textContent = finalDamage.toFixed(2);
+    });
+  });
+</script>

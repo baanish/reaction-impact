@@ -27,22 +27,22 @@ const sidebarSections = SIDEBAR[langCode].reduce((col, item, i) => {
 		{sidebarSections.map((section) => (
 			<li>
 				<div class="nav-group">
-					<details class="nav-group-title" open={section.open}>
-						<summary style="text-transform:capitalize">
+					<details open={section.open}>
+						<summary class="nav-group-title" style="text-transform:capitalize">
 							{section.text}
 						</summary>
-					<ul>
-						{section.children.map((child) => (
-							<li class="nav-link">
-								<a
-									href={`${Astro.site.pathname}${child.link}`}
-									aria-current={`${currentPageMatch === child.link ? 'page' : 'false'}`}
-								>
-									<text style="text-transform:capitalize">{child.text}</text>
-								</a>
-							</li>
-						))}
-					</ul>
+						<ul>
+							{section.children.map((child) => (
+								<li class="nav-link">
+									<a
+										href={`${Astro.site.pathname}${child.link}`}
+										aria-current={`${currentPageMatch === child.link ? 'page' : 'false'}`}
+									>
+										<text style="text-transform:capitalize">{child.text}</text>
+									</a>
+								</li>
+							))}
+						</ul>
 					</details>
 				</div>
 			</li>
@@ -88,9 +88,34 @@ const sidebarSections = SIDEBAR[langCode].reduce((col, item, i) => {
 	.nav-group-title {
 		font-size: 1rem;
 		font-weight: 700;
-		padding: 0.1rem 1rem;
 		text-transform: uppercase;
 		margin-bottom: 0.5rem;
+	}
+	.nav-group-title summary {
+		cursor: pointer;
+		position: relative;
+		padding: 0.1rem 1rem;
+	}
+	.nav-group-title summary::before {
+		content: '▶';
+		position: absolute;
+		left: 0;
+		transform: rotate(0deg);
+		transition: transform 0.2s;
+	}
+	.nav-group-title[open] > summary::before {
+		transform: rotate(90deg);
+	}
+	.nav-group ul {
+		padding-left: 1rem;
+		border-left: 1px solid #ddd;
+		margin-left: 1rem;
+	}
+	.nav-group li {
+		list-style-type: none;
+	}
+	:global(:root.theme-dark) .nav-group ul {
+		border-left-color: #555;
 	}
 
 	.nav-link a {
