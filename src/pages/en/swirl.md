@@ -4,25 +4,30 @@ description: intro about the Swirl reaction
 layout: ../../layouts/MainLayout.astro
 ---
 
+![Elemental Reaction Chart](/elemental-reaction-chart.jpg)
+
 ## Triggering Elements
 ### Anemo
 Applying Anemo onto 
-[Cryo](https://baanish.github.io/reaction-impact/en/cryo), 
-[Electro](https://baanish.github.io/reaction-impact/en/electro), 
-[Hydro](https://baanish.github.io/reaction-impact/en/hydro), 
-and [Pyro](https://baanish.github.io/reaction-impact/en/pyro) 
+[Cryo](/reaction-impact/en/cryo),
+[Electro](/reaction-impact/en/electro),
+[Hydro](/reaction-impact/en/hydro),
+and [Pyro](/reaction-impact/en/pyro)
 can trigger an swirl reaction.
 
-## Effects
-Applying Anemo onto an enemy with one of the PECH
-([Cryo](https://baanish.github.io/reaction-impact/en/cryo), 
-[Electro](https://baanish.github.io/reaction-impact/en/electro), 
-[Hydro](https://baanish.github.io/reaction-impact/en/hydro), 
-and [Pyro](https://baanish.github.io/reaction-impact/en/pyro)) 
-elements will case an AOE ring of damage of that element around the affected enemy. 
-    
-> **_NOTE:_**  It is possible to swirl an element on the player character as well, Jean and Kazuha are two examples who can do that.
+## 5 Second Explanation
+Swirl spreads an element to nearby enemies, dealing damage of that element.
 
-This effect will trigger the asscoiated reactions if the enemies around the swirled character have an element on them.
+## 1 Minute Explanation
+Swirl is a transformative reaction that happens when you use an Anemo attack on an enemy that has Cryo, Electro, Hydro, or Pyro on them. It deals a small amount of damage of the swirled element in an area, and it also spreads that element to other nearby enemies. This is great for setting up other reactions, as you can apply an element to a whole group of enemies at once.
 
-> **_Example:_**  Swirling [Pyro](https://baanish.github.io/reaction-impact/en/pyro) near an ememy effected by [Cryo](https://baanish.github.io/reaction-impact/en/cryo) will trigger an [Melt](https://baanish.github.io/reaction-impact/en/melt) reaction on the enemy with cryo on it.
+## Max Detail Explanation
+The damage from Swirl is transformative, so it scales with the level and Elemental Mastery of the character who triggers it. The damage is also affected by the elemental resistance of the enemies.
+
+The formula for the damage is:
+
+`Base Swirl Damage * (1 + Elemental Mastery Bonus) * Elemental Resistance Multiplier`
+
+The "Base Swirl Damage" is a value that scales with the character's level. The "Elemental Mastery Bonus" is a percentage increase that you get from the character's Elemental Mastery stat. The "Elemental Resistance Multiplier" is a value that is calculated based on the enemy's resistance to the swirled element.
+
+Swirl is a very versatile reaction, and it's a key part of many powerful teams. It's especially good with characters who can trigger it frequently, like Venti, Kazuha, and Sucrose.
