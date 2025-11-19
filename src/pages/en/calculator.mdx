@@ -1,0 +1,21 @@
+---
+title: Damage Calculator
+description: Interactive damage calculator for transformative reactions.
+layout: ../../layouts/MainLayout.astro
+---
+
+import TransformativeCalculator from '../../components/Calculator/TransformativeCalculator.jsx';
+
+# Damage Calculator
+
+Use this tool to estimate the damage of **Transformative Reactions** (Swirl, Superconduct, Electro-Charged, Shatter, Overload, Bloom, Hyperbloom, Burgeon).
+
+## Instructions
+1.  **Character Level:** Select the level of the character triggering the reaction.
+2.  **Reaction:** Choose the reaction type.
+3.  **Elemental Mastery:** Enter the triggering character's EM.
+4.  **Enemy RES:** Enter the enemy's resistance to the reaction element (e.g., Pyro RES for Overload). Standard enemies usually have 10%.
+
+<TransformativeCalculator client:visible />
+
+> **Note:** This calculator assumes a standard Level 90 base damage of ~1446. Actual values may vary slightly based on patch updates.

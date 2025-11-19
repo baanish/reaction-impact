@@ -37,6 +37,7 @@ export const SIDEBAR = {
 	en: [
 		{ text: 'Navigation', header: true, open: true },
 		{ text: 'Home', link: 'reaction-impact/en/introduction' },
+		{ text: 'Damage Calculator', link: 'reaction-impact/en/calculator' },
 		{ text: 'Nod-Krai Region', link: 'reaction-impact/en/nod-krai' },
 
 		{ text: 'Elements', header: true, open: true },
